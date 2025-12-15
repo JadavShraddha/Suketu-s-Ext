@@ -1,0 +1,45 @@
+{
+  "id": "98dbe48f-3dd6-410e-a286-cf6a145e845a",
+  "name": "Suketu Ext",
+  "publisher": "Default Publisher",
+  "version": "1.0.0.0",
+  "brief": "",
+  "description": "",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [
+    {
+      "id": "b93399b0-8834-43b1-8aa9-269063b779c3",
+      "name": "Tamimi",
+      "publisher": "SKP",
+      "version": "1.0.0.2"
+    },
+    {
+      "id": "92b90d1d-ecde-4d26-a95b-1d57720e79c6",
+      "name": "Pagero E-Invoicing",
+      "version": "25.1.125.35477",
+      "publisher": "Pagero AB"
+    }
+  ],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "27.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50500
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "16.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
